@@ -4,6 +4,7 @@
   version,
 }:
 buildGoApplication {
+  enableParallelBuilding = true;
   inherit version;
   pname = "generate";
   src = lib.cleanSource ../.;
